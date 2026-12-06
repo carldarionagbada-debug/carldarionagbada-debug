@@ -5,7 +5,28 @@
 <br />
 
 <div align="center">
+  <a href="mailto:carldarionagbada@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0B130E?style=for-the-badge&logo=gmail&logoColor=4ADE80" alt="Email" />
+  </a>
+  <a href="https://github.com/carldarionagbada-debug?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-0B130E?style=for-the-badge&logo=github&logoColor=4ADE80" alt="Repositories" />
+  </a>
+  <a href="https://github.com/carldarionagbada-debug/rust-rag">
+    <img src="https://img.shields.io/badge/FEATURED_RUST_RAG-0B130E?style=for-the-badge&logo=rust&logoColor=4ADE80" alt="Rust RAG" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=carldarionagbada-debug&color=22C55E&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
+
+<br />
+
+<div align="center">
   <img src="./assets/radar.svg?v=3" alt="Dual Moving Programming Language and AI Tool Icons" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/console.svg?v=4" alt="Animated Rust profile.toml Terminal Console" width="100%" />
 </div>
 
 <br />
@@ -18,6 +39,12 @@
 
 <div align="center">
   <img src="./assets/pipeline.svg?v=3" alt="AI and Rust Engineering Pipeline" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/carldarionagbada-debug/carldarionagbada-debug/output/github-contribution-grid-snake-dark.svg" alt="Animated Contribution Graph Snake" width="100%" />
 </div>
 
 <br />

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218" width="900" height="218" role="img" aria-label="Animated Rust profile.toml terminal console">
+  <defs>
+    <clipPath id="termClip">
+      <rect x="0" y="0" width="900" height="218" rx="12"/>
+    </clipPath>
+    <linearGradient id="prog" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .bar-title { font: 600 11px "SFMono-Regular", Consolas, monospace; fill: #6EE7B7; letter-spacing: 0.06em; }
+    .cmd { font: 600 12.5px "SFMono-Regular", Consolas, monospace; fill: #4ADE80; }
+    .sec { font: 700 12.5px "SFMono-Regular", Consolas, monospace; fill: #22C55E; }
+    .key { font: 500 12.5px "SFMono-Regular", Consolas, monospace; fill: #86EFAC; }
+    .val { font: 400 12.5px "SFMono-Regular", Consolas, monospace; fill: #ECFDF5; }
+    .dim { font: 400 11.5px "SFMono-Regular", Consolas, monospace; fill: #6EE7B7; }
+    .cur { animation: blink 0.9s steps(2, start) infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="217" rx="12" fill="#060A07" stroke="#1A2E20"/>
+  <rect x="1" y="1" width="898" height="32" rx="11" fill="#0B130E"/>
+  <line x1="1" y1="33" x2="899" y2="33" stroke="#1A2E20" stroke-width="1"/>
+
+  <circle cx="22" cy="17" r="4.5" fill="#16A34A"/>
+  <circle cx="38" cy="17" r="4.5" fill="#22C55E"/>
+  <circle cx="54" cy="17" r="4.5" fill="#4ADE80">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="76" y="21" class="bar-title">carldarion@rust-ai:~/profile  —  cargo + ml workspace</text>
+
+  <text x="24" y="60" class="cmd">$ cat profile.toml</text>
+
+  <text x="24" y="84" class="sec">[developer]</text>
+  <text x="24" y="104" class="key">name           </text><text x="148" y="104" class="val">= "Carl Darion Agbada"</text>
+  <text x="24" y="124" class="key">role           </text><text x="148" y="124" class="val">= "CS Student &amp; Aspiring Software Engineer"</text>
+  <text x="24" y="144" class="key">favorite_lang  </text><text x="148" y="144" class="val">= "Rust"</text>
+  <text x="24" y="164" class="key">focus          </text><text x="148" y="164" class="val">= ["AI", "Machine Learning", "RAG", "Systems"]</text>
+
+  <line x1="515" y1="50" x2="515" y2="196" stroke="#1A2E20" stroke-width="1"/>
+
+  <text x="536" y="60" class="cmd">$ cargo test --workspace</text>
+  <text x="536" y="84" class="dim">Compiling rust-rag v0.1.0</text>
+  <text x="536" y="104" class="dim">Running  ml-bench 5-fold CV ... 98.0%</text>
+  <text x="536" y="124" class="dim">Running  arch::mlp XOR ....... 0.0016</text>
+
+  <rect x="536" y="140" width="336" height="12" rx="6" fill="#0B130E" stroke="#1E3A26"/>
+  <rect x="538" y="142" width="120" height="8" rx="4" fill="url(#prog)">
+    <animate attributeName="width" values="36;332;332;36" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="536" y="176" class="cmd">status: ALL CHECKS PASSING</text>
+  <rect class="cur" x="748" y="164" width="8" height="14" fill="#4ADE80"/>
+</svg>
