@@ -1,17 +1,23 @@
 <div align="center">
-  <img src="./assets/hero.svg?v=2" alt="Carl Darion Agbada — Rust, AI &amp; Machine Learning" width="100%" />
+  <img src="./assets/hero.svg?v=3" alt="Carl Darion Agbada — Rust, AI &amp; Machine Learning" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/radar.svg?v=2" alt="Moving Languages and AI Tech Icons" width="100%" />
+  <img src="./assets/radar.svg?v=3" alt="Dual Moving Programming Language and AI Tool Icons" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/pipeline.svg?v=2" alt="AI and Rust Engineering Pipeline" width="100%" />
+  <img src="./assets/telemetry.svg?v=3" alt="Live AI Radar, Training Loss Curve, and Compute Equalizer" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/pipeline.svg?v=3" alt="AI and Rust Engineering Pipeline" width="100%" />
 </div>
 
 <br />
@@ -32,29 +38,33 @@
 </details>
 
 <details>
-  <summary><strong>Tech Stack Matrix</strong> — click to inspect languages, ML frameworks &amp; tooling</summary>
+  <summary><strong>Full Programming Languages &amp; AI Stack (20 Tools)</strong> — click to inspect</summary>
   <br />
 
-**Favorite Language & Systems**
+**Programming Languages**
 
 ![Rust](https://img.shields.io/badge/Rust-0B130E?style=for-the-badge&logo=rust&logoColor=4ADE80)
-
-**AI & Machine Learning**
-
 ![Python](https://img.shields.io/badge/Python-0B130E?style=for-the-badge&logo=python&logoColor=4ADE80)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B130E?style=for-the-badge&logo=typescript&logoColor=4ADE80)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B130E?style=for-the-badge&logo=javascript&logoColor=4ADE80)
+![C++](https://img.shields.io/badge/C++-0B130E?style=for-the-badge&logo=cplusplus&logoColor=4ADE80)
+![C](https://img.shields.io/badge/C-0B130E?style=for-the-badge&logo=c&logoColor=4ADE80)
+![Go](https://img.shields.io/badge/Go-0B130E?style=for-the-badge&logo=go&logoColor=4ADE80)
+![SQL](https://img.shields.io/badge/SQL-0B130E?style=for-the-badge&logo=postgresql&logoColor=4ADE80)
+![Bash](https://img.shields.io/badge/Bash-0B130E?style=for-the-badge&logo=gnubash&logoColor=4ADE80)
+![HTML5](https://img.shields.io/badge/HTML5-0B130E?style=for-the-badge&logo=html5&logoColor=4ADE80)
+
+**AI, Machine Learning &amp; Engineering**
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-0B130E?style=for-the-badge&logo=pytorch&logoColor=4ADE80)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-0B130E?style=for-the-badge&logo=tensorflow&logoColor=4ADE80)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0B130E?style=for-the-badge&logo=scikitlearn&logoColor=4ADE80)
 ![NumPy](https://img.shields.io/badge/NumPy-0B130E?style=for-the-badge&logo=numpy&logoColor=4ADE80)
 ![Pandas](https://img.shields.io/badge/Pandas-0B130E?style=for-the-badge&logo=pandas&logoColor=4ADE80)
 ![Jupyter](https://img.shields.io/badge/Jupyter-0B130E?style=for-the-badge&logo=jupyter&logoColor=4ADE80)
-
-**Software & Web Engineering**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0B130E?style=for-the-badge&logo=typescript&logoColor=4ADE80)
 ![React](https://img.shields.io/badge/React-0B130E?style=for-the-badge&logo=react&logoColor=4ADE80)
 ![Vite](https://img.shields.io/badge/Vite-0B130E?style=for-the-badge&logo=vite&logoColor=4ADE80)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B130E?style=for-the-badge&logo=tailwindcss&logoColor=4ADE80)
+![Docker](https://img.shields.io/badge/Docker-0B130E?style=for-the-badge&logo=docker&logoColor=4ADE80)
 ![Git](https://img.shields.io/badge/Git-0B130E?style=for-the-badge&logo=git&logoColor=4ADE80)
 
 </details>
@@ -92,14 +102,14 @@ epoch=3000 loss=0.001643
   <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=carldarionagbada-debug&show_icons=true&hide_border=true&bg_color=060A07&title_color=4ADE80&icon_color=22C55E&text_color=DCFCE7&ring_color=22C55E" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carldarionagbada-debug&layout=compact&hide_border=true&bg_color=060A07&title_color=4ADE80&text_color=DCFCE7" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=carldarionagbada-debug&show_icons=true&hide_border=true&bg_color=060A07&title_color=4ADE80&icon_color=22C55E&text_color=DCFCE7&ring_color=22C55E&v=3" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carldarionagbada-debug&layout=compact&hide_border=true&bg_color=060A07&title_color=4ADE80&text_color=DCFCE7&v=3" alt="Top Languages" height="165" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=carldarionagbada-debug&bg_color=060A07&color=86EFAC&line=22C55E&point=4ADE80&area=true&area_color=22C55E&hide_border=true" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=carldarionagbada-debug&bg_color=060A07&color=86EFAC&line=22C55E&point=4ADE80&area=true&area_color=22C55E&hide_border=true&v=3" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 </details>
@@ -107,5 +117,5 @@ epoch=3000 loss=0.001643
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg?v=2" alt="Footer" width="100%" />
+  <img src="./assets/footer.svg?v=3" alt="Animated Footer Wave" width="100%" />
 </div>
