@@ -17,3 +17,5 @@ Open to collaborating on AI, ML, and software engineering projects.
 ---
 
 Always building and experimenting.
+
+Open source and AI experiments welcome.
