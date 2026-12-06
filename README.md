@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Carl Darion Agbada — Rust, AI &amp; Machine Learning" width="100%" />
+  <img src="./assets/hero.svg?v=2" alt="Carl Darion Agbada — Rust, AI &amp; Machine Learning" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/radar.svg" alt="Moving Languages and AI Tech Icons" width="100%" />
+  <img src="./assets/radar.svg?v=2" alt="Moving Languages and AI Tech Icons" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/pipeline.svg" alt="AI and Rust Engineering Pipeline" width="100%" />
+  <img src="./assets/pipeline.svg?v=2" alt="AI and Rust Engineering Pipeline" width="100%" />
 </div>
 
 <br />
@@ -107,5 +107,5 @@ epoch=3000 loss=0.001643
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+  <img src="./assets/footer.svg?v=2" alt="Footer" width="100%" />
 </div>
