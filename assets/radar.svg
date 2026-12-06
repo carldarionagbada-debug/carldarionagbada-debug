@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 54" width="900" height="54" role="img" aria-label="Moving technology ticker">
+  <defs>
+    <linearGradient id="fadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090B" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090B" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="track">
+      <rect x="1" y="1" width="898" height="52" rx="10"/>
+    </clipPath>
+  </defs>
+  <style>
+    .item { font: 600 12px "SFMono-Regular", Consolas, monospace; fill: #E4E4E7; letter-spacing: 0.08em; }
+    .dot { fill: #F97316; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="53" rx="10" fill="#09090B" stroke="#27272A"/>
+
+  <g clip-path="url(#track)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-980 0" dur="20s" repeatCount="indefinite"/>
+      <text x="20" y="31" class="item">RUST  //  PYTORCH  //  PYTHON  //  RAG ENGINES  //  VECTOR SEARCH  //  SCIKIT-LEARN  //  TENSORFLOW  //  TYPESCRIPT  //  REACT 19  //  GOOGLE GENAI  //  SYSTEMS  //  </text>
+      <text x="1000" y="31" class="item">RUST  //  PYTORCH  //  PYTHON  //  RAG ENGINES  //  VECTOR SEARCH  //  SCIKIT-LEARN  //  TENSORFLOW  //  TYPESCRIPT  //  REACT 19  //  GOOGLE GENAI  //  SYSTEMS  //  </text>
+    </g>
+    <rect x="1" y="1" width="70" height="52" fill="url(#fadeL)"/>
+    <rect x="829" y="1" width="70" height="52" fill="url(#fadeR)"/>
+  </g>
+</svg>

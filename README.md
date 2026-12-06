@@ -1,26 +1,46 @@
-# Carl Darion Agbada
+<div align="center">
+  <img src="./assets/hero.svg" alt="Carl Darion Agbada — Rust, AI &amp; Machine Learning" width="100%" />
+</div>
 
-**CS Student | Rust & AI/ML Enthusiast | Aspiring Software Engineer**
+<br />
 
-Exploring Artificial Intelligence, Machine Learning, and high-performance systems in **Rust** (my favorite programming language) from Lipa City, Batangas, Philippines. Focused on building fast, reliable ML tooling, intelligent systems, and clean software one experiment at a time.
+<div align="center">
+  <img src="./assets/radar.svg" alt="Technology Ticker" width="100%" />
+</div>
 
----
+<br />
 
-## Focus Areas
+<div align="center">
+  <img src="./assets/pipeline.svg" alt="AI and Rust Engineering Pipeline" width="100%" />
+</div>
 
-- **Rust for AI & Systems** — Memory-safe, high-throughput vector search, RAG engines, and developer tooling in Rust
-- **Machine Learning & Deep Learning** — Neural network architectures, classification benchmarks, and model evaluation
-- **Applied AI & LLM Engineering** — Intelligent assistants, retrieval pipelines, and interactive AI interfaces
-- **Software Engineering** — Typed full-stack applications with TypeScript, React, and Express
+<br />
 
----
+<details open>
+  <summary><strong>Interactive Project Explorer (6 Repositories)</strong> — click to collapse/expand</summary>
+  <br />
 
-## Tech Stack
+| Repository | Language | Focus | Description |
+| :--- | :--- | :--- | :--- |
+| [**`rust-rag`**](https://github.com/carldarionagbada-debug/rust-rag) | Rust | AI / RAG | Zero-dependency Rust TF-IDF vector retrieval engine for RAG |
+| [**`ml-bench`**](https://github.com/carldarionagbada-debug/ml-bench) | Python | Machine Learning | Classification & k-fold evaluation toolkit (k-NN, Naive Bayes, Logistic Regression) |
+| [**`arch`**](https://github.com/carldarionagbada-debug/arch) | Python | Deep Learning | Neural network architectures and pure-Python MLP experiments |
+| [**`termal`**](https://github.com/carldarionagbada-debug/termal) | Python | AI Tooling | Terminal-based ML experiment tracker CLI for logging and comparing runs |
+| [**`CARL`**](https://github.com/carldarionagbada-debug/CARL) | TypeScript | Applied AI | CARL NEXUS — AI-powered assistant web app built with Google GenAI & React 19 |
+| [**`carlsda`**](https://github.com/carldarionagbada-debug/carlsda) | TypeScript | Data & ML UI | Smart Data & AI Analytics interface with Recharts & Google GenAI |
 
-### Favorite Language & Systems
+</details>
+
+<details>
+  <summary><strong>Tech Stack Matrix</strong> — click to inspect languages, ML frameworks &amp; tooling</summary>
+  <br />
+
+**Favorite Language & Systems**
+
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
-### AI & Machine Learning
+**AI & Machine Learning**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -29,32 +49,63 @@ Exploring Artificial Intelligence, Machine Learning, and high-performance system
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-### Software & Web Engineering
+**Software & Web Engineering**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
+</details>
 
-## Featured Projects
+<details>
+  <summary><strong>Verified Local Benchmark Outputs</strong> — click to view live test results</summary>
+  <br />
 
-| Repository | Language | Focus | Description |
-| --- | --- | --- | --- |
-| [`rust-rag`](https://github.com/carldarionagbada-debug/rust-rag) | Rust | AI / RAG | Zero-dependency Rust TF-IDF vector retrieval engine for RAG |
-| [`ml-bench`](https://github.com/carldarionagbada-debug/ml-bench) | Python | Machine Learning | Classification & k-fold evaluation toolkit (k-NN, Naive Bayes, Logistic Regression) |
-| [`arch`](https://github.com/carldarionagbada-debug/arch) | Python | Deep Learning | Neural network architectures and pure-Python MLP experiments |
-| [`termal`](https://github.com/carldarionagbada-debug/termal) | Python | AI Tooling | Terminal-based ML experiment tracker CLI for logging and comparing runs |
-| [`CARL`](https://github.com/carldarionagbada-debug/CARL) | TypeScript | Applied AI | CARL NEXUS — AI-powered assistant web app built with Google GenAI & React 19 |
-| [`carlsda`](https://github.com/carldarionagbada-debug/carlsda) | TypeScript | Data & ML UI | Smart Data & AI Analytics interface with Recharts & Google GenAI |
+**`rust-rag` (`cargo test && cargo run`)**
+```text
+test retriever::tests::ranks_relevant_document_first ... ok
+Query: how does RAG retrieval work
+#1 [rag_architecture.txt] score=0.1867
+```
 
----
+**`ml-bench` (5-Fold Cross-Validation)**
+```text
+MODEL                  ACC      PREC     REC      F1
+KNN (k=5)              0.9800   0.9898   0.9700   0.9798
+GaussianNB             0.9800   0.9898   0.9700   0.9798
+LogisticRegression     0.9800   0.9898   0.9700   0.9798
+```
 
-## GitHub Stats
+**`arch` (`python -m arch.mlp` XOR Convergence)**
+```text
+epoch=   1 loss=0.291150
+epoch=1500 loss=0.005816
+epoch=3000 loss=0.001643
+```
 
-![Carl's GitHub Stats](https://github-readme-stats.vercel.app/api?username=carldarionagbada-debug&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=carldarionagbada-debug&layout=compact&theme=tokyonight&hide_border=true)
+</details>
 
----
+<details open>
+  <summary><strong>Live GitHub Telemetry &amp; Activity</strong> — click to collapse/expand</summary>
+  <br />
 
-*Always building, experimenting, and learning — open to collaborating on Rust, AI, Machine Learning, and Software Engineering projects.*
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=carldarionagbada-debug&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=F97316&icon_color=22D3EE&text_color=E4E4E7" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carldarionagbada-debug&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=F97316&text_color=E4E4E7" alt="Top Languages" height="165" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=carldarionagbada-debug&bg_color=09090B&color=A1A1AA&line=F97316&point=22D3EE&area=true&hide_border=true" alt="Contribution Activity Graph" width="100%" />
+</div>
+
+</details>
+
+<br />
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="Footer" width="100%" />
+</div>
