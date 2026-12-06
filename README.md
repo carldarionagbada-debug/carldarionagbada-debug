@@ -9,3 +9,7 @@ Exploring AI, ML, and software development. Building and learning one project at
 - Artificial Intelligence & Machine Learning
 - Software Engineering & System Design
 - Building practical projects and experiments
+
+## Always Learning
+
+Open to collaborating on AI, ML, and software engineering projects.
