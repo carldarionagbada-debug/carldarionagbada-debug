@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Carl Darion Agbada - Rust, AI and Machine Learning Engineer">
   <defs>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#18181B" stroke-width="1"/>
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#102115" stroke-width="1"/>
     </pattern>
     <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F97316" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#F97316" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4ADE80" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
     </linearGradient>
-    <filter id="glow-orange" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="glow-cyan" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="280" rx="14"/>
+    </clipPath>
+    <filter id="glow-green" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
   <style>
-    .title { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #F4F4F5; letter-spacing: -0.02em; }
-    .sub { font: 500 13px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #F97316; letter-spacing: 0.08em; }
-    .mono { font: 400 13px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #A1A1AA; }
-    .tag-text { font: 600 11px "SFMono-Regular", Consolas, monospace; fill: #E4E4E7; }
-    .status-text { font: 500 11px "SFMono-Regular", Consolas, monospace; fill: #86EFAC; }
+    .title { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ECFDF5; letter-spacing: -0.02em; }
+    .sub { font: 600 13px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #4ADE80; letter-spacing: 0.08em; }
+    .mono { font: 400 13px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; fill: #A7F3D0; }
+    .muted { font: 400 11px "SFMono-Regular", Consolas, monospace; fill: #6EE7B7; }
+    .tag-text { font: 600 11px "SFMono-Regular", Consolas, monospace; fill: #DCFCE7; }
+    .status-text { font: 600 11px "SFMono-Regular", Consolas, monospace; fill: #4ADE80; }
     .cursor { animation: blink 1s steps(2, start) infinite; }
     .pulse-ring { transform-origin: 48px 42px; animation: pulseRing 2.4s ease-out infinite; }
     .line1 { animation: cycle1 9s infinite; opacity: 0; }
     .line2 { animation: cycle2 9s infinite; opacity: 0; }
     .line3 { animation: cycle3 9s infinite; opacity: 0; }
-    .scan { animation: scanMove 4.5s ease-in-out infinite; }
+    .scan { animation: scanMove 4.2s ease-in-out infinite; }
     @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes pulseRing { 0% { transform: scale(1); opacity: 0.85; } 100% { transform: scale(2.8); opacity: 0; } }
+    @keyframes pulseRing { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes scanMove { 0% { transform: translateX(-260px); } 100% { transform: translateX(920px); } }
     @keyframes cycle1 { 0%, 28% { opacity: 1; } 33%, 100% { opacity: 0; } }
     @keyframes cycle2 { 0%, 33% { opacity: 0; } 36%, 62% { opacity: 1; } 67%, 100% { opacity: 0; } }
@@ -41,97 +41,97 @@
     }
   </style>
 
-  <rect x="0.5" y="0.5" width="899" height="279" rx="14" fill="#09090B" stroke="#27272A"/>
-  <rect x="1" y="1" width="898" height="278" rx="13" fill="url(#grid)" opacity="0.7"/>
+  <rect x="0.5" y="0.5" width="899" height="279" rx="14" fill="#060A07" stroke="#1A2E20"/>
+  <rect x="1" y="1" width="898" height="278" rx="13" fill="url(#grid)" opacity="0.8"/>
 
-  <g clip-path="inset(0 round 14px)">
+  <g clip-path="url(#cardClip)">
     <rect class="scan" x="0" y="0" width="240" height="2.5" fill="url(#beam)"/>
   </g>
 
   <circle class="pulse-ring" cx="48" cy="42" r="4" fill="none" stroke="#22C55E" stroke-width="1.5"/>
-  <circle cx="48" cy="42" r="4" fill="#22C55E"/>
+  <circle cx="48" cy="42" r="4" fill="#4ADE80"/>
   <text x="64" y="46" class="status-text">ONLINE // LIPA CITY, BATANGAS, PH</text>
 
   <text x="42" y="106" class="title">CARL DARION AGBADA</text>
   <text x="42" y="132" class="sub">RUST  /  AI &amp; MACHINE LEARNING  /  SOFTWARE ENGINEERING</text>
 
-  <rect x="42" y="154" width="490" height="40" rx="8" fill="#111114" stroke="#27272A"/>
-  <text x="58" y="179" class="mono" fill="#F97316">&gt;_</text>
+  <rect x="42" y="154" width="490" height="40" rx="8" fill="#0B130E" stroke="#1E3A26"/>
+  <text x="58" y="179" class="mono" fill="#4ADE80">&gt;_</text>
   <text x="82" y="179" class="mono line1">Building zero-dependency RAG &amp; vector engines in Rust</text>
   <text x="82" y="179" class="mono line2">Prototyping neural networks &amp; ML benchmarks in Python</text>
   <text x="82" y="179" class="mono line3">Shipping typed AI interfaces with TypeScript &amp; GenAI</text>
-  <rect class="cursor" x="512" y="167" width="8" height="15" fill="#F97316"/>
+  <rect class="cursor" x="512" y="167" width="8" height="15" fill="#4ADE80"/>
 
   <g transform="translate(42, 214)">
-    <rect x="0" y="0" width="86" height="28" rx="6" fill="#18181B" stroke="#F97316" stroke-opacity="0.65"/>
+    <rect x="0" y="0" width="86" height="28" rx="6" fill="#0D1710" stroke="#22C55E"/>
     <text x="43" y="18" text-anchor="middle" class="tag-text">RUST</text>
 
-    <rect x="96" y="0" width="110" height="28" rx="6" fill="#18181B" stroke="#27272A"/>
+    <rect x="96" y="0" width="110" height="28" rx="6" fill="#0D1710" stroke="#1E3A26"/>
     <text x="151" y="18" text-anchor="middle" class="tag-text">PYTHON / ML</text>
 
-    <rect x="216" y="0" width="116" height="28" rx="6" fill="#18181B" stroke="#27272A"/>
+    <rect x="216" y="0" width="116" height="28" rx="6" fill="#0D1710" stroke="#1E3A26"/>
     <text x="274" y="18" text-anchor="middle" class="tag-text">RAG / LLMS</text>
 
-    <rect x="342" y="0" width="114" height="28" rx="6" fill="#18181B" stroke="#27272A"/>
+    <rect x="342" y="0" width="114" height="28" rx="6" fill="#0D1710" stroke="#1E3A26"/>
     <text x="399" y="18" text-anchor="middle" class="tag-text">TYPESCRIPT</text>
   </g>
 
   <g transform="translate(568, 34)">
-    <rect x="0" y="0" width="292" height="212" rx="10" fill="#111114" stroke="#27272A"/>
-    <text x="16" y="22" class="mono" font-size="11">NEURAL_FLOW // LIVE</text>
+    <rect x="0" y="0" width="292" height="212" rx="10" fill="#0B130E" stroke="#1E3A26"/>
+    <text x="16" y="22" class="muted">NEURAL_FLOW // LIVE</text>
 
-    <path id="e1" d="M 48 68 L 146 56" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e2" d="M 48 68 L 146 106" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e3" d="M 48 118 L 146 56" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e4" d="M 48 118 L 146 106" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e5" d="M 48 118 L 146 156" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e6" d="M 48 168 L 146 106" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e7" d="M 48 168 L 146 156" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e8" d="M 146 56 L 244 88" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e9" d="M 146 106 L 244 88" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e10" d="M 146 106 L 244 146" stroke="#27272A" stroke-width="1.2" fill="none"/>
-    <path id="e11" d="M 146 156 L 244 146" stroke="#27272A" stroke-width="1.2" fill="none"/>
+    <path id="e1" d="M 48 68 L 146 56" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e2" d="M 48 68 L 146 106" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e3" d="M 48 118 L 146 56" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e4" d="M 48 118 L 146 106" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e5" d="M 48 118 L 146 156" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e6" d="M 48 168 L 146 106" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e7" d="M 48 168 L 146 156" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e8" d="M 146 56 L 244 88" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e9" d="M 146 106 L 244 88" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e10" d="M 146 106 L 244 146" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
+    <path id="e11" d="M 146 156 L 244 146" stroke="#1A2E20" stroke-width="1.3" fill="none"/>
 
-    <circle r="3.2" fill="#F97316" filter="url(#glow-orange)">
+    <circle r="3.2" fill="#4ADE80" filter="url(#glow-green)">
       <animateMotion dur="2.1s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion>
     </circle>
-    <circle r="3.2" fill="#22D3EE" filter="url(#glow-cyan)">
+    <circle r="3.2" fill="#22C55E" filter="url(#glow-green)">
       <animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite"><mpath href="#e4"/></animateMotion>
     </circle>
-    <circle r="3.2" fill="#F97316" filter="url(#glow-orange)">
+    <circle r="3.2" fill="#4ADE80" filter="url(#glow-green)">
       <animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite"><mpath href="#e7"/></animateMotion>
     </circle>
-    <circle r="3.2" fill="#22D3EE" filter="url(#glow-cyan)">
+    <circle r="3.2" fill="#86EFAC" filter="url(#glow-green)">
       <animateMotion dur="1.9s" begin="0.3s" repeatCount="indefinite"><mpath href="#e8"/></animateMotion>
     </circle>
-    <circle r="3.2" fill="#F97316" filter="url(#glow-orange)">
+    <circle r="3.2" fill="#22C55E" filter="url(#glow-green)">
       <animateMotion dur="2.0s" begin="1.0s" repeatCount="indefinite"><mpath href="#e10"/></animateMotion>
     </circle>
-    <circle r="3.2" fill="#22D3EE" filter="url(#glow-cyan)">
+    <circle r="3.2" fill="#4ADE80" filter="url(#glow-green)">
       <animateMotion dur="2.3s" begin="1.4s" repeatCount="indefinite"><mpath href="#e11"/></animateMotion>
     </circle>
 
-    <circle cx="48" cy="68" r="7" fill="#18181B" stroke="#F97316" stroke-width="2"/>
-    <circle cx="48" cy="118" r="7" fill="#18181B" stroke="#22D3EE" stroke-width="2"/>
-    <circle cx="48" cy="168" r="7" fill="#18181B" stroke="#F97316" stroke-width="2"/>
+    <circle cx="48" cy="68" r="7" fill="#0D1710" stroke="#22C55E" stroke-width="2"/>
+    <circle cx="48" cy="118" r="7" fill="#0D1710" stroke="#4ADE80" stroke-width="2"/>
+    <circle cx="48" cy="168" r="7" fill="#0D1710" stroke="#22C55E" stroke-width="2"/>
 
-    <circle cx="146" cy="56" r="8" fill="#18181B" stroke="#F97316" stroke-width="2">
+    <circle cx="146" cy="56" r="8" fill="#0D1710" stroke="#4ADE80" stroke-width="2">
       <animate attributeName="r" values="7;9;7" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="146" cy="106" r="8" fill="#18181B" stroke="#22D3EE" stroke-width="2">
+    <circle cx="146" cy="106" r="8" fill="#0D1710" stroke="#22C55E" stroke-width="2">
       <animate attributeName="r" values="7;9.5;7" dur="2.5s" begin="0.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="146" cy="156" r="8" fill="#18181B" stroke="#F97316" stroke-width="2">
+    <circle cx="146" cy="156" r="8" fill="#0D1710" stroke="#4ADE80" stroke-width="2">
       <animate attributeName="r" values="7;9;7" dur="2.1s" begin="1.0s" repeatCount="indefinite"/>
     </circle>
 
-    <circle cx="244" cy="88" r="9" fill="#18181B" stroke="#22D3EE" stroke-width="2.2">
-      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
+    <circle cx="244" cy="88" r="9" fill="#0D1710" stroke="#4ADE80" stroke-width="2.2">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="244" cy="146" r="9" fill="#18181B" stroke="#F97316" stroke-width="2.2">
-      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.0s" begin="0.9s" repeatCount="indefinite"/>
+    <circle cx="244" cy="146" r="9" fill="#0D1710" stroke="#22C55E" stroke-width="2.2">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.0s" begin="0.9s" repeatCount="indefinite"/>
     </circle>
 
-    <text x="16" y="198" class="mono" font-size="10">IN:3  HIDDEN:3  OUT:2  [ACTIVE]</text>
+    <text x="16" y="198" class="muted" font-size="10">IN:3  HIDDEN:3  OUT:2  [ACTIVE]</text>
   </g>
 </svg>

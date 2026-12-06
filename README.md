@@ -5,7 +5,7 @@
 <br />
 
 <div align="center">
-  <img src="./assets/radar.svg" alt="Technology Ticker" width="100%" />
+  <img src="./assets/radar.svg" alt="Moving Languages and AI Tech Icons" width="100%" />
 </div>
 
 <br />
@@ -37,25 +37,25 @@
 
 **Favorite Language & Systems**
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-0B130E?style=for-the-badge&logo=rust&logoColor=4ADE80)
 
 **AI & Machine Learning**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0B130E?style=for-the-badge&logo=python&logoColor=4ADE80)
+![PyTorch](https://img.shields.io/badge/PyTorch-0B130E?style=for-the-badge&logo=pytorch&logoColor=4ADE80)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0B130E?style=for-the-badge&logo=tensorflow&logoColor=4ADE80)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0B130E?style=for-the-badge&logo=scikitlearn&logoColor=4ADE80)
+![NumPy](https://img.shields.io/badge/NumPy-0B130E?style=for-the-badge&logo=numpy&logoColor=4ADE80)
+![Pandas](https://img.shields.io/badge/Pandas-0B130E?style=for-the-badge&logo=pandas&logoColor=4ADE80)
+![Jupyter](https://img.shields.io/badge/Jupyter-0B130E?style=for-the-badge&logo=jupyter&logoColor=4ADE80)
 
 **Software & Web Engineering**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B130E?style=for-the-badge&logo=typescript&logoColor=4ADE80)
+![React](https://img.shields.io/badge/React-0B130E?style=for-the-badge&logo=react&logoColor=4ADE80)
+![Vite](https://img.shields.io/badge/Vite-0B130E?style=for-the-badge&logo=vite&logoColor=4ADE80)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B130E?style=for-the-badge&logo=tailwindcss&logoColor=4ADE80)
+![Git](https://img.shields.io/badge/Git-0B130E?style=for-the-badge&logo=git&logoColor=4ADE80)
 
 </details>
 
@@ -92,14 +92,14 @@ epoch=3000 loss=0.001643
   <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=carldarionagbada-debug&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=F97316&icon_color=22D3EE&text_color=E4E4E7" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carldarionagbada-debug&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=F97316&text_color=E4E4E7" alt="Top Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=carldarionagbada-debug&show_icons=true&hide_border=true&bg_color=060A07&title_color=4ADE80&icon_color=22C55E&text_color=DCFCE7&ring_color=22C55E" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=carldarionagbada-debug&layout=compact&hide_border=true&bg_color=060A07&title_color=4ADE80&text_color=DCFCE7" alt="Top Languages" height="165" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=carldarionagbada-debug&bg_color=09090B&color=A1A1AA&line=F97316&point=22D3EE&area=true&hide_border=true" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=carldarionagbada-debug&bg_color=060A07&color=86EFAC&line=22C55E&point=4ADE80&area=true&area_color=22C55E&hide_border=true" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 </details>

@@ -6,49 +6,48 @@
     </filter>
   </defs>
   <style>
-    .head { font: 600 11px "SFMono-Regular", Consolas, monospace; fill: #A1A1AA; letter-spacing: 0.08em; }
-    .node-title { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #F4F4F5; }
-    .node-sub { font: 400 11px "SFMono-Regular", Consolas, monospace; fill: #A1A1AA; }
-    .accent { fill: #F97316; }
+    .head { font: 600 11px "SFMono-Regular", Consolas, monospace; fill: #6EE7B7; letter-spacing: 0.08em; }
+    .node-title { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #ECFDF5; }
+    .node-sub { font: 400 11px "SFMono-Regular", Consolas, monospace; fill: #86EFAC; }
   </style>
 
-  <rect x="0.5" y="0.5" width="899" height="147" rx="12" fill="#09090B" stroke="#27272A"/>
+  <rect x="0.5" y="0.5" width="899" height="147" rx="12" fill="#060A07" stroke="#1A2E20"/>
   <text x="24" y="28" class="head">ENGINEERING_PIPELINE // RUST + ML + APPLIED AI</text>
 
-  <path id="p1" d="M 206 82 L 246 82" stroke="#3F3F46" stroke-width="2" fill="none"/>
-  <path id="p2" d="M 426 82 L 466 82" stroke="#3F3F46" stroke-width="2" fill="none"/>
-  <path id="p3" d="M 646 82 L 686 82" stroke="#3F3F46" stroke-width="2" fill="none"/>
+  <path id="p1" d="M 206 82 L 246 82" stroke="#1E3A26" stroke-width="2" fill="none"/>
+  <path id="p2" d="M 426 82 L 466 82" stroke="#1E3A26" stroke-width="2" fill="none"/>
+  <path id="p3" d="M 646 82 L 686 82" stroke="#1E3A26" stroke-width="2" fill="none"/>
 
-  <circle r="3.5" fill="#F97316" filter="url(#glow)">
+  <circle r="3.5" fill="#4ADE80" filter="url(#glow)">
     <animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion>
   </circle>
-  <circle r="3.5" fill="#22D3EE" filter="url(#glow)">
+  <circle r="3.5" fill="#22C55E" filter="url(#glow)">
     <animateMotion dur="1.4s" begin="0.45s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion>
   </circle>
-  <circle r="3.5" fill="#F97316" filter="url(#glow)">
+  <circle r="3.5" fill="#4ADE80" filter="url(#glow)">
     <animateMotion dur="1.4s" begin="0.9s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion>
   </circle>
 
   <g transform="translate(26, 48)">
-    <rect width="180" height="68" rx="8" fill="#111114" stroke="#F97316" stroke-opacity="0.7"/>
+    <rect width="180" height="68" rx="8" fill="#0B130E" stroke="#22C55E"/>
     <text x="14" y="27" class="node-title">RUST RETRIEVAL</text>
     <text x="14" y="48" class="node-sub">rust-rag // TF-IDF</text>
   </g>
 
   <g transform="translate(246, 48)">
-    <rect width="180" height="68" rx="8" fill="#111114" stroke="#27272A"/>
+    <rect width="180" height="68" rx="8" fill="#0B130E" stroke="#1E3A26"/>
     <text x="14" y="27" class="node-title">NEURAL MODELS</text>
     <text x="14" y="48" class="node-sub">arch // MLP &amp; PyTorch</text>
   </g>
 
   <g transform="translate(466, 48)">
-    <rect width="180" height="68" rx="8" fill="#111114" stroke="#27272A"/>
+    <rect width="180" height="68" rx="8" fill="#0B130E" stroke="#1E3A26"/>
     <text x="14" y="27" class="node-title">EVALUATION</text>
     <text x="14" y="48" class="node-sub">ml-bench &amp; termal</text>
   </g>
 
   <g transform="translate(686, 48)">
-    <rect width="188" height="68" rx="8" fill="#111114" stroke="#22D3EE" stroke-opacity="0.65"/>
+    <rect width="188" height="68" rx="8" fill="#0B130E" stroke="#4ADE80" stroke-opacity="0.75"/>
     <text x="14" y="27" class="node-title">AI INTERFACES</text>
     <text x="14" y="48" class="node-sub">CARL &amp; carlsda</text>
   </g>
