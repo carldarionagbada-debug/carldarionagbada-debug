@@ -13,3 +13,7 @@ Exploring AI, ML, and software development. Building and learning one project at
 ## Always Learning
 
 Open to collaborating on AI, ML, and software engineering projects.
+
+---
+
+Always building and experimenting.
