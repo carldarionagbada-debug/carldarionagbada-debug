@@ -1,21 +1,24 @@
 # Carl Darion Agbada
 
-**CS Student | AI & Machine Learning Enthusiast | Aspiring Software Engineer**
+**CS Student | Rust & AI/ML Enthusiast | Aspiring Software Engineer**
 
-Exploring Artificial Intelligence, Machine Learning, and Software Engineering from Lipa City, Batangas, Philippines. Focused on building intelligent systems, experimenting with modern ML architectures, and turning ideas into working software.
+Exploring Artificial Intelligence, Machine Learning, and high-performance systems in **Rust** (my favorite programming language) from Lipa City, Batangas, Philippines. Focused on building fast, reliable ML tooling, intelligent systems, and clean software one experiment at a time.
 
 ---
 
 ## Focus Areas
 
-- **Machine Learning & Deep Learning** — Supervised/unsupervised learning, neural network architectures, and model evaluation
-- **Applied AI & LLM Systems** — Intelligent assistants, prompt engineering, RAG pipelines, and agentic workflows
-- **Data & Experimentation** — Data preprocessing, feature engineering, and reproducible ML pipelines
-- **Software Engineering** — Clean, typed full-stack interfaces for AI-powered tools
+- **Rust for AI & Systems** — Memory-safe, high-throughput vector search, RAG engines, and developer tooling in Rust
+- **Machine Learning & Deep Learning** — Neural network architectures, classification benchmarks, and model evaluation
+- **Applied AI & LLM Engineering** — Intelligent assistants, retrieval pipelines, and interactive AI interfaces
+- **Software Engineering** — Typed full-stack applications with TypeScript, React, and Express
 
 ---
 
 ## Tech Stack
+
+### Favorite Language & Systems
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 
 ### AI & Machine Learning
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -36,13 +39,22 @@ Exploring Artificial Intelligence, Machine Learning, and Software Engineering fr
 
 ## Featured Projects
 
-| Repository | Focus | Description |
-| --- | --- | --- |
-| [`arch`](https://github.com/carldarionagbada-debug/arch) | Deep Learning / ML | Neural network architectures, ML experiments, and model prototyping in Python |
-| [`CARL`](https://github.com/carldarionagbada-debug/CARL) | Applied AI | CARL NEXUS — AI-powered web application and intelligent assistant interface |
-| [`carlsda`](https://github.com/carldarionagbada-debug/carlsda) | Data & ML UI | Smart Data & AI Analytics interface for exploring datasets and ML workflows |
-| [`termal`](https://github.com/carldarionagbada-debug/termal) | AI Tooling | Terminal-based AI & ML workflow utility for local model experiments |
+| Repository | Language | Focus | Description |
+| --- | --- | --- | --- |
+| [`rust-rag`](https://github.com/carldarionagbada-debug/rust-rag) | Rust | AI / RAG | Zero-dependency Rust TF-IDF vector retrieval engine for RAG |
+| [`ml-bench`](https://github.com/carldarionagbada-debug/ml-bench) | Python | Machine Learning | Classification & k-fold evaluation toolkit (k-NN, Naive Bayes, Logistic Regression) |
+| [`arch`](https://github.com/carldarionagbada-debug/arch) | Python | Deep Learning | Neural network architectures and pure-Python MLP experiments |
+| [`termal`](https://github.com/carldarionagbada-debug/termal) | Python | AI Tooling | Terminal-based ML experiment tracker CLI for logging and comparing runs |
+| [`CARL`](https://github.com/carldarionagbada-debug/CARL) | TypeScript | Applied AI | CARL NEXUS — AI-powered assistant web app built with Google GenAI & React 19 |
+| [`carlsda`](https://github.com/carldarionagbada-debug/carlsda) | TypeScript | Data & ML UI | Smart Data & AI Analytics interface with Recharts & Google GenAI |
 
 ---
 
-*Always building, experimenting, and learning — open to collaborating on AI, Machine Learning, and Software Engineering projects.*
+## GitHub Stats
+
+![Carl's GitHub Stats](https://github-readme-stats.vercel.app/api?username=carldarionagbada-debug&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=carldarionagbada-debug&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+*Always building, experimenting, and learning — open to collaborating on Rust, AI, Machine Learning, and Software Engineering projects.*
