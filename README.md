@@ -44,7 +44,7 @@
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/carldarionagbada-debug/carldarionagbada-debug/output/github-contribution-grid-snake-dark.svg" alt="Animated Contribution Graph Snake" width="100%" />
+  <img src="./assets/robot-grid.svg?v=5" alt="Animated Green AI Robot Contribution Grid" width="100%" />
 </div>
 
 <br />
